@@ -1,10 +1,10 @@
 {
-  "version": "1.0.10",
-  "url": "https://gptchat207-collab.github.io/school-updates/55735268060f04360b4bd354a923f5ca/SchoolAssets-Update-1.0.10.zip",
-  "sha256": "a9cd0e0411fea1bbc00a7f004fd8a2e5a4840f5256fd50891cb4acaec2254641",
-  "size": 1502923,
+  "version": "1.0.11",
+  "url": "https://gptchat207-collab.github.io/school-updates/55735268060f04360b4bd354a923f5ca/SchoolAssets-Update-1.0.11.zip",
+  "sha256": "8a16caed9f437485ed2b3e558ea55b6f74f35bc51349fffa75800669ed55a96c",
+  "size": 1507582,
   "minPython": "3.12",
-  "installer": "https://gptchat207-collab.github.io/school-updates/55735268060f04360b4bd354a923f5ca/SchoolAssets-Windows-1.0.10.zip",
-  "installerSha256": "a2921f628f0b39ffe5f563b69c358b1d0913500f3e02f8dc71d3bbb9676e98cd",
-  "installerSize": 26636978
+  "installer": "https://gptchat207-collab.github.io/school-updates/55735268060f04360b4bd354a923f5ca/SchoolAssets-Windows-1.0.11.zip",
+  "installerSha256": "ef1b9351afbaffd6da70be591ad9f767c3240546e7ea4b7174c15f42730d4a64",
+  "installerSize": 26641741
 }
