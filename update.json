@@ -1,12 +1,12 @@
 {
-  "version": "1.1.12",
-  "url": "https://gptchat207-collab.github.io/school-updates/55735268060f04360b4bd354a923f5ca/SchoolAssets-Update-1.1.12.zip",
-  "sha256": "2e0727c7d4c3170d9a8bc7c455b44e1aff456ae9addee443fd4f84589037ddc1",
-  "size": 1602172,
+  "version": "1.1.13",
+  "url": "https://gptchat207-collab.github.io/school-updates/55735268060f04360b4bd354a923f5ca/SchoolAssets-Update-1.1.13.zip",
+  "sha256": "20b753d53fa0f70c3f4f1c34c2d09e40ba58f674b7d358b4cc244e87a6a1440e",
+  "size": 1604572,
   "minPython": "3.12",
-  "installer": "https://gptchat207-collab.github.io/school-updates/55735268060f04360b4bd354a923f5ca/SchoolAssets-Windows-1.1.12.zip",
-  "installerSha256": "d295490df8514fb5b14b2cfb4395a62982f7485f4f42e1e4c737a0160965538b",
-  "installerSize": 26737475,
+  "installer": "https://gptchat207-collab.github.io/school-updates/55735268060f04360b4bd354a923f5ca/SchoolAssets-Windows-1.1.13.zip",
+  "installerSha256": "0a47ca015514f8d26849422e35c72d190112e8242e2d1ca97da93690f220b770",
+  "installerSize": 26739927,
   "requires": {
     "Django": "5.2.20",
     "whitenoise": "6.12.0",
@@ -29,5 +29,5 @@
     "pycparser": "3.11",
     "typing-extensions": "4.16.0"
   },
-  "signature": "JXV7ylmAxyda7k0axcZrPdn0YsU78OPNYQF/yoaABaGEvLeMWLP/KbxSCl5372QKSAPAqUWCMtvkPUBwXO0yBw=="
+  "signature": "AblVUrLVvPTpQHZxWBRWpWyjyxdjyaIl2erPmaLkcK8t+yE6tXdgHWOa9i6kFUjyEKdjYQhfYjotZQjcXpcLDQ=="
 }
